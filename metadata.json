@@ -1,0 +1,8 @@
+{
+  "name": "NEOXZ Sovereign AI",
+  "description": "High-fidelity campaign engine powered by NEOXZ Quantum Nodes and the DSS Protocol. Integrated with NEOXZ Bank AI for liquidity-driven marketing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
